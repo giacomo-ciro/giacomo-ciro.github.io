@@ -1,17 +1,21 @@
+- date: "october 2026"
+  description: "took part in the [{Tech: Europe} Agentic AI Hack](https://hackathons.techeurope.io/events/tech-europe-agentic-ai-hack-3)."
+  strong: false
+
 - date: "june 2026"
   description: "[open-sourced](https://github.com/ire-research/ire) the first [integrated research environment (ire)](https://ire-research.com/)."
   strong: false
   
 - date: "june 2026"
-  description: "participated in the robotics & ai track of the [eurotech x hkte hackathon](https://www.hkengage.gov.hk/en/events/eurotech-x-hkte-hackathon)."
+  description: "took part in the [eurotech x hkte hackathon](https://www.hkengage.gov.hk/en/events/eurotech-x-hkte-hackathon)."
   strong: false
 
 - date: "april 2026"
-  description: built [this](https://github.com/alexcaldarone/datathon-2026/tree/main) in 24h and achieved top five in the [datathon 2026](https://www.datathon.ai/).
+  description: "took part in the [datathon 2026](https://www.datathon.ai/)."
   strong: false
   
 - date: "april 2026"
-  description: "started my msc thesis in 3d egocentric vision at the [cvg](https://cvg.ethz.ch/) lab in zurich."
+  description: "joined the [cvg](https://cvg.ethz.ch/) lab in zurich for my msc thesis."
   strong: true
 
 - date: "september 2025"
@@ -62,28 +66,16 @@
   description: "started a new position as machine learning researcher at [bidsa](https://bidsa.unibocconi.eu/)"
   strong: true
 
-- date: "august 2024"
-  description: "restructured [bsml](https://bsmachinelearning.com/) as the first machine learning project incubator at bocconi university"
-  strong: true
-
 - date: "july 2024"
   description: "graduated my bsc with 110 cum laude"
   strong: true
 
-- date: "june 2024"
-  description: "submitted my [bsc thesis](http://www.giacomociro.com/assets/docs/giacomo_ciro_bemacs_24.pdf)"
-  strong: true
-
 - date: "september 2023"
-  description: "started my boxing career"
+  description: "started boxing"
   strong: false
 
 - date: "june 2023"
   description: "co-founded [bsml](https://bsmachinelearning.com/)"
-  strong: true
-
-- date: "may 2023"
-  description: "decided to pursue a career in machine learning"
   strong: true
 
 - date: "september 2021"
@@ -99,7 +91,7 @@
   strong: false
 
 - date: "september 2010"
-  description: "started my rugby career"
+  description: "started playing rugby"
   strong: false
 
 - date: "september 2009"
