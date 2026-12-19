@@ -1,3 +1,11 @@
+- date: "december 2026"
+  description: "graduated my msc with 110 cum laude"
+  strong: true
+
+- date: "december 2026"
+  description: "started an internship at [dream machines](https://dream-machines.eu/)"
+  strong: true
+
 - date: "october 2026"
   description: "took part in the [{Tech: Europe} Agentic AI Hack](https://hackathons.techeurope.io/events/tech-europe-agentic-ai-hack-3)."
   strong: false
@@ -21,10 +29,6 @@
 - date: "september 2025"
   description: "joined [lead the future (ltf)](https://www.leadthefuture.tech/) as mentee"
   strong: false
-
-- date: "september 2025"
-  description: "concluded my internship at [lexroom.ai](https://www.lexroom.ai/)"
-  strong: true
 
 - date: "september 2025"
   description: "presented [our research](https://www.biorxiv.org/content/10.64898/2026.08.31.747783v1) on transcriptomics scaling laws at [cibb 2025](https://www.bioinformatics.polimi.it/CIBB2025/)"
