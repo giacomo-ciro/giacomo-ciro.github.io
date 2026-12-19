@@ -1,3 +1,11 @@
+- title: "superstream: incremental superquadric decomposition from egocentric videos"
+  date: "december 2026"
+  tags: "computer vision, 3d reconstruction"
+  description: "reconstructed objects as superquadrics from egocentric rgb-d video, integrating one view at a time with constant memory and robustness to camera drift."
+  links:
+    project page: https://superstream3d.github.io/
+  thumbnail: "261219.png"
+
 - title: "brainy storm"
   date: "october 2026"
   tags: "ai agents, hackathon"
@@ -52,15 +60,15 @@
     website: https://ire-research.com
   thumbnail: "260630.png"
 
-- title: "so-101 policy training"
-  date: "june 2026"
-  tags: "robotics, imitation learning, hackathon"
-  description: "trained act and smolvla policies on a so-101 robotic arm, failing miserably but learning a lot."
-  links:
-    code: https://github.com/giacomo-ciro/eurotech-hackathon
-    hackathon: https://www.hkengage.gov.hk/en/events/eurotech-x-hkte-hackathon
-    demo: https://github.com/giacomo-ciro/eurotech-hackathon/blob/main/public/blue_ext.gif
-  thumbnail: "260606.png"
+# - title: "so-101 policy training"
+#   date: "june 2026"
+#   tags: "robotics, imitation learning, hackathon"
+#   description: "trained act and smolvla policies on a so-101 robotic arm, failing miserably but learning a lot."
+#   links:
+#     code: https://github.com/giacomo-ciro/eurotech-hackathon
+#     hackathon: https://www.hkengage.gov.hk/en/events/eurotech-x-hkte-hackathon
+#     demo: https://github.com/giacomo-ciro/eurotech-hackathon/blob/main/public/blue_ext.gif
+#   thumbnail: "260606.png"
 
 - title: "autoresearch hft"
   date: "may 2026"
