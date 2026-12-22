@@ -95,7 +95,6 @@
   links:
     code: "https://github.com/giacomo-ciro/diffusion-llms"
     arxiv: "https://arxiv.org/abs/2603.06123"
-    openreview: "https://openreview.net/forum?id=gnQVz850h6&nesting=2&sort=date-desc"
   thumbnail: "260300.png"
 
 - title: "knowledge graph of the italian law"
