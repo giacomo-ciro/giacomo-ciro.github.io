@@ -4,6 +4,7 @@
   description: "reconstructed objects as superquadrics from egocentric rgb-d video, integrating one view at a time with constant memory and robustness to camera drift."
   links:
     project page: https://superstream3d.github.io/
+    arxiv: https://arxiv.org/abs/2612.34795
   thumbnail: "261219.png"
 
 - title: "brainy storm"
