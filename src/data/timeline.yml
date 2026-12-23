@@ -1,8 +1,12 @@
-- date: "december 2026"
+- date: "18 december 2026"
   description: "graduated my msc with 110 cum laude"
   strong: true
 
-- date: "december 2026"
+- date: "11 december 2026"
+  description: "presented [our research](https://arxiv.org/abs/2603.06123) on diffusion language models at the [diffulm workshop](https://7amin.github.io/diffulm-neurips2026/) at neurips 2026 in sydney"
+  strong: true
+
+- date: "01 december 2026"
   description: "started an internship at [dream machines](https://dream-machines.eu/)"
   strong: true
 
